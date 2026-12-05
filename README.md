@@ -1,7 +1,7 @@
 # Glam Imperio – Sistema de Gestión de Citas
 
 <p align="center">
-  <img src="https://raw.githubusercontent.com/alextselegidis/easyappointments/develop/logo.png" alt="Glam Imperio" width="150">
+  <img src="https://raw.githubusercontent.com/skalos/assets/img/logo-glam.png" alt="Glam Imperio" width="150">
 </p>
 
 <h3 align="center">Sistema de reserva y administración de citas para Glam Imperio</h3>
