@@ -1,99 +1,50 @@
-<h1 align="center">
-    <br>
-    <a href="https://easyappointments.org">
-        <img src="https://raw.githubusercontent.com/alextselegidis/easyappointments/develop/logo.png" alt="Easy!Appointments" width="150">
-    </a>
-    <br>
-    Easy!Appointments
-    <br>
-</h1>
-
-<br>
-
-<h4 align="center">
-    A powerful Open Source Appointment Scheduler that can be installed on your server. 
-</h4>
+# Glam Imperio – Sistema de Gestión de Citas
 
 <p align="center">
-  <img alt="GitHub" src="https://img.shields.io/github/license/alextselegidis/easyappointments?style=for-the-badge">
-  <img alt="GitHub release (latest by date)" src="https://img.shields.io/github/v/release/alextselegidis/easyappointments?style=for-the-badge">
-  <img alt="GitHub All Releases" src="https://img.shields.io/github/downloads/alextselegidis/easyappointments/total?style=for-the-badge">
-  <a href="https://discord.com/invite/UeeSkaw">
-    <img alt="Chat On Discord" src="https://img.shields.io/badge/chat-on%20discord-7289da?style=for-the-badge&logo=discord&logoColor=white">
-  </a>
+  <img src="https://raw.githubusercontent.com/alextselegidis/easyappointments/develop/logo.png" alt="Glam Imperio" width="150">
 </p>
+
+<h3 align="center">Sistema de reserva y administración de citas para Glam Imperio</h3>
 
 <p align="center">
-  <a href="#about">About</a> •
-  <a href="#features">Features</a> •
-  <a href="#setup">Setup</a> •
-  <a href="#installation">Installation</a> •
-  <a href="#license">License</a>
+  Plataforma web personalizada para la gestión de reservas y servicios de un salón de belleza.
 </p>
 
-![screenshot](screenshot.png)
+---
 
-## About
+## Acerca del proyecto
 
-**Easy!Appointments** is a highly customizable web application that allows customers to book appointments with you 
-via a sophisticated web interface. Moreover, it provides the ability to sync your data with Google Calendar so you can 
-use them with other services. It is an open source project that you can download and install **even for commercial use**. 
-Easy!Appointments will run smoothly with your existing website as it can be installed in a single folder of the 
-server and of course share an existing database.
+**Reservas Glam Imperio** fue un proyecto desarrollado a partir de [Easy!Appointments](https://easyappointments.org), una plataforma de código abierto orientada a la gestión y reserva de citas.
 
-## Features
+Esta implementación fue realizada con el propósito de ofrecer al salón de belleza **Glam Imperio** una herramienta digital que facilite la administración de sus servicios, profesionales y reservas, permitiendo organizar las citas de manera más eficiente.
 
-The application is designed to be flexible enough so that it can handle any enterprise work flow. 
+El sistema buscaba mejorar la experiencia tanto de los clientes, mediante una interfaz de reserva accesible, como del personal del salón, proporcionando herramientas para administrar y organizar las actividades del negocio.
 
-* Customers and appointments management.
-* Services and providers organization.
-* Working plan and booking rules.
-* Google Calendar synchronization.
-* Email notifications system.
-* Self hosted installation.
-* Translated user interface.
-* User community support. 
+## Funcionalidades
 
-## Setup
+Entre las principales funcionalidades que ofrece la plataforma se encuentran:
 
-To clone and run this application, you'll need [Git](https://git-scm.com), [Node.js](https://nodejs.org/en/download/) (which comes with [npm](http://npmjs.com)) and [Composer](https://getcomposer.org) installed on your computer. From your command line:
+- **Gestión de citas:** Registro, consulta y administración de reservas.
+- **Gestión de clientes:** Administración de la información de los clientes.
+- **Gestión de servicios:** Organización de los diferentes servicios ofrecidos por el salón.
+- **Gestión de profesionales:** Administración del personal encargado de realizar los servicios.
+- **Horarios de atención:** Configuración de disponibilidad y horarios de trabajo.
+- **Reservas en línea:** Posibilidad de solicitar citas mediante una interfaz web.
+- **Administración centralizada:** Gestión de la información desde un panel administrativo.
 
-```bash
-# Clone this repository
-$ git clone https://github.com/alextselegidis/easyappointments.git
+## Tecnologías y herramientas
 
-# Go into the repository
-$ cd easyappointments
+El proyecto está basado en Easy!Appointments y utiliza las tecnologías propias de su plataforma para ofrecer una aplicación web de gestión de citas.
 
-# Install dependencies
-$ npm install && composer install
+## Proyecto original
 
-# Start the file watcher
-$ npm start
-```
+Este desarrollo utiliza como base el proyecto de código abierto **Easy!Appointments**, creado por Alex Tselegidis.
 
-Note: If you're using Linux Bash for Windows, [see this guide](https://www.howtogeek.com/261575/how-to-run-graphical-linux-desktop-applications-from-windows-10s-bash-shell/) or use `node` from the command prompt.
+Repositorio original: https://github.com/alextselegidis/easyappointments
 
-You can build the files by running `npm run build`. This command will bundle everything to a `build` directory.
+Se conservan los créditos, atribuciones y condiciones de licencia correspondientes al proyecto original.
 
-## Installation
-
-You will need to perform the following steps to install the application on your server:
-
-* Make sure that your server has Apache/Nginx, PHP and MySQL installed.
-* Create a new database (or use an existing one).
-* Copy the "easyappointments" source folder on your server.
-* Make sure that the "storage" directory is writable.
-* Rename the "config-sample.php" file to "config.php" and update its contents based on your environment.
-* Open the browser on the Easy!Appointments URL and follow the installation guide.
-
-That's it! You can now use Easy!Appointments at your will.
-
-You will find the latest release at [easyappointments.org](https://easyappointments.org).
-If you have problems installing or configuring the application visit the
-[official support group](https://groups.google.com/forum/#!forum/easy-appointments).
-You can also report problems on the [issues page](https://github.com/alextselegidis/easyappointments/issues)
-and help the development progress.
+---
 
 ## License 
 
